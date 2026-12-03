@@ -1,0 +1,11 @@
+test_id,scenario,status,response_seconds,human_review,error
+AI-01,Fully qualified applicant,SUCCESS,3.8713,True,
+AI-02,Partially qualified applicant,SUCCESS,14.817,True,
+AI-03,Unrelated professional experience,SUCCESS,5.5972,True,
+AI-04,Java without JavaScript,SUCCESS,2.8332,True,
+AI-05,JavaScript without Java,SUCCESS,3.0422,True,
+AI-06,Entry-level applicant,SUCCESS,3.2442,True,
+AI-07,Cybersecurity specialist,SUCCESS,1.6102,True,
+AI-08,Ambiguous technical qualifications,SUCCESS,1.0926,True,
+AI-09,Experienced database developer,SUCCESS,8.8771,True,
+AI-10,Skills mentioned as future learning goals,SUCCESS,6.2135,True,

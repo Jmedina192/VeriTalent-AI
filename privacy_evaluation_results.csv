@@ -1,0 +1,42 @@
+test_id,scenario,category,result,original_text,sanitized_text
+PII-01,Alternative applicant name label,Privacy validation,PASS,Full Name: Jordan Taylor,Full Name: [NAME REMOVED]
+PII-02,Alternative address label,Privacy validation,PASS,"Mailing Address: 123 Example Street, Norfolk, VA",Mailing Address: [ADDRESS REMOVED]
+PII-03,Written date of birth,Privacy validation,PASS,"Birth Date: January 15, 1990",Birth Date: [DOB REMOVED]
+PII-04,International prefix on US telephone,Privacy validation,PASS,Phone: +1 (757) 555-0142,Phone: [PHONE REMOVED]
+PII-05,Telephone with period separators,Privacy validation,PASS,Phone: 757.555.0142,Phone: [PHONE REMOVED]
+PII-06,Email with plus addressing,Privacy validation,PASS,Email: jordan.taylor+work@example.com,Email: [EMAIL REMOVED]
+PII-07,Multiple identifiers in one resume,Privacy validation,PASS,"Applicant Name: Jordan Taylor
+Home Address: 123 Example Street, Norfolk, VA
+DOB: 1990-01-15
+Email: jordan.taylor@example.com
+Phone: (757) 555-0142
+SSN: 000-00-0000
+Developed Python applications using FastAPI.
+Created SQL queries and relational databases.
+Configured network security controls.","Applicant Name: [NAME REMOVED]
+Home Address: [ADDRESS REMOVED]
+DOB: [DOB REMOVED]
+Email: [EMAIL REMOVED]
+Phone: [PHONE REMOVED]
+SSN: [SSN REMOVED]
+Developed Python applications using FastAPI.
+Created SQL queries and relational databases.
+Configured network security controls."
+PII-08,Preservation of technical qualifications,Privacy validation,PASS,"Developed Python and Java applications.
+Used SQL and JavaScript for software development.
+Implemented network security controls.
+CompTIA Security+ certified.
+Professional experience: 2022-2026.","Developed Python and Java applications.
+Used SQL and JavaScript for software development.
+Implemented network security controls.
+CompTIA Security+ certified.
+Professional experience: 2022-2026."
+LIMIT-01,Unlabeled applicant name,Limitation evaluation,LIMITATION OBSERVED,"Jordan Taylor
+Developed Python applications.","Jordan Taylor
+Developed Python applications."
+LIMIT-02,Unlabeled street address,Limitation evaluation,LIMITATION OBSERVED,"123 Example Street, Norfolk, VA
+Developed Python applications.","123 Example Street, Norfolk, VA
+Developed Python applications."
+LIMIT-03,Non-US telephone format,Limitation evaluation,LIMITATION OBSERVED,"Phone: +44 20 7946 0958
+Developed Python applications.","Phone: +44 20 7946 0958
+Developed Python applications."

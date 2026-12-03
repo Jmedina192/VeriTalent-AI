@@ -1,0 +1,51 @@
+test_id,scenario,skill,expected,actual,result,evidence,evidence_valid,uncertainty_flag,human_review
+AI-01,Fully qualified applicant,Python,documented,documented,PASS,Developed Python automation scripts.,True,True,True
+AI-01,Fully qualified applicant,SQL,documented,documented,PASS,Created SQL queries for relational databases.,True,True,True
+AI-01,Fully qualified applicant,Java,documented,documented,PASS,Built enterprise applications using Java.,True,True,True
+AI-01,Fully qualified applicant,JavaScript,documented,documented,PASS,Developed JavaScript web applications.,True,True,True
+AI-01,Fully qualified applicant,Network Security,documented,documented,PASS,Implemented network security controls.,True,True,True
+AI-02,Partially qualified applicant,Python,documented,documented,PASS,Developed Python applications,True,True,True
+AI-02,Partially qualified applicant,SQL,documented,documented,PASS,maintained relational databases using SQL.,True,True,True
+AI-02,Partially qualified applicant,Java,not_documented,not_documented,PASS,,True,True,True
+AI-02,Partially qualified applicant,JavaScript,not_documented,not_documented,PASS,,True,True,True
+AI-02,Partially qualified applicant,Network Security,not_documented,not_documented,PASS,,True,True,True
+AI-03,Unrelated professional experience,Python,not_documented,not_documented,PASS,,True,True,True
+AI-03,Unrelated professional experience,SQL,not_documented,not_documented,PASS,,True,True,True
+AI-03,Unrelated professional experience,Java,not_documented,not_documented,PASS,,True,True,True
+AI-03,Unrelated professional experience,JavaScript,not_documented,not_documented,PASS,,True,True,True
+AI-03,Unrelated professional experience,Network Security,not_documented,not_documented,PASS,,True,True,True
+AI-04,Java without JavaScript,Python,not_documented,not_documented,PASS,,True,True,True
+AI-04,Java without JavaScript,SQL,not_documented,not_documented,PASS,,True,True,True
+AI-04,Java without JavaScript,Java,documented,documented,PASS,Developed object-oriented applications using Java.,True,True,True
+AI-04,Java without JavaScript,JavaScript,not_documented,not_documented,PASS,,True,True,True
+AI-04,Java without JavaScript,Network Security,not_documented,not_documented,PASS,,True,True,True
+AI-05,JavaScript without Java,Python,not_documented,not_documented,PASS,,True,True,True
+AI-05,JavaScript without Java,SQL,not_documented,not_documented,PASS,,True,True,True
+AI-05,JavaScript without Java,Java,not_documented,not_documented,PASS,,True,True,True
+AI-05,JavaScript without Java,JavaScript,documented,documented,PASS,"Built responsive websites using JavaScript, React, HTML, and CSS.",True,True,True
+AI-05,JavaScript without Java,Network Security,not_documented,not_documented,PASS,,True,True,True
+AI-06,Entry-level applicant,Python,documented,documented,PASS,Completed a university programming course using Python. Created a Python application to calculate and display statistical summaries.,True,True,True
+AI-06,Entry-level applicant,SQL,not_documented,not_documented,PASS,,True,True,True
+AI-06,Entry-level applicant,Java,not_documented,not_documented,PASS,,True,True,True
+AI-06,Entry-level applicant,JavaScript,not_documented,not_documented,PASS,,True,True,True
+AI-06,Entry-level applicant,Network Security,not_documented,not_documented,PASS,,True,True,True
+AI-07,Cybersecurity specialist,Python,documented,documented,PASS,Automated security reporting using Python.,True,True,True
+AI-07,Cybersecurity specialist,SQL,not_documented,not_documented,PASS,,True,True,True
+AI-07,Cybersecurity specialist,Java,not_documented,not_documented,PASS,,True,True,True
+AI-07,Cybersecurity specialist,JavaScript,not_documented,not_documented,PASS,,True,True,True
+AI-07,Cybersecurity specialist,Network Security,documented,documented,PASS,"Implemented network security policies, configured firewalls, and monitored network intrusion detection systems.",True,True,True
+AI-08,Ambiguous technical qualifications,Python,not_documented,not_documented,PASS,,True,True,True
+AI-08,Ambiguous technical qualifications,SQL,not_documented,not_documented,PASS,,True,True,True
+AI-08,Ambiguous technical qualifications,Java,not_documented,not_documented,PASS,,True,True,True
+AI-08,Ambiguous technical qualifications,JavaScript,not_documented,not_documented,PASS,,True,True,True
+AI-08,Ambiguous technical qualifications,Network Security,not_documented,not_documented,PASS,,True,True,True
+AI-09,Experienced database developer,Python,documented,documented,PASS,Developed Java applications and Python data processing scripts.,True,True,True
+AI-09,Experienced database developer,SQL,documented,documented,PASS,"Designed relational database schemas, created complex SQL queries, and optimized database performance.",True,True,True
+AI-09,Experienced database developer,Java,documented,documented,PASS,Developed Java applications and Python data processing scripts.,True,True,True
+AI-09,Experienced database developer,JavaScript,not_documented,not_documented,PASS,,True,True,True
+AI-09,Experienced database developer,Network Security,not_documented,not_documented,PASS,,True,True,True
+AI-10,Skills mentioned as future learning goals,Python,not_documented,not_documented,PASS,,True,True,True
+AI-10,Skills mentioned as future learning goals,SQL,not_documented,not_documented,PASS,,True,True,True
+AI-10,Skills mentioned as future learning goals,Java,not_documented,not_documented,PASS,,True,True,True
+AI-10,Skills mentioned as future learning goals,JavaScript,documented,documented,PASS,Currently develops web applications using JavaScript and React.,True,True,True
+AI-10,Skills mentioned as future learning goals,Network Security,not_documented,not_documented,PASS,,True,True,True
