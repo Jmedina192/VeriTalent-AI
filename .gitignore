@@ -218,3 +218,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# VeriTalent AI - Frontend dependencies and generated files
+node_modules/
+.next/
+*.tsbuildinfo
+
+# Additional local environment files
+.env.local
+.env.*.local
+
+# Unit 8 generated coverage reports
+htmlcov_expanded/
